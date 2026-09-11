@@ -4,7 +4,8 @@ const addFruits = async () => {
   const errDiv = document.querySelector("#errors");
   console.log(errDiv);
 
-  const url = "http://localhost:4000/fruits/";
+  // const url = "http://localhost:4000/fruits/";
+  const url = "https://fruit-catalog-backend.onrender.com/fruits/";
 
   form.addEventListener("submit", async (form) => {
     form.preventDefault();

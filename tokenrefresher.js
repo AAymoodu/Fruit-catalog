@@ -11,7 +11,8 @@ async function refreshTokenFunction() {
     location.href = "./login.html";
     return;
   }
-  const url = `http://localhost:4000/users/token/refresh`;
+//   const url = `http://localhost:4000/users/token/refresh`;
+  const url = `https://fruit-catalog-backend.onrender.com/users/token/refresh`;
   const payload = {
     refreshToken,
   };

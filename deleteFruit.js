@@ -10,7 +10,8 @@ const deleteButton = document.getElementById("delete");
 const getUrl = () => {
   const params = new URLSearchParams(window.location.search);
   const fruitId = params.get("id");
-  return `http://localhost:4000/fruits/${fruitId}`;
+  // return `http://localhost:4000/fruits/${fruitId}`;
+  return `https://fruit-catalog-backend.onrender.com/fruits/${fruitId}`;
 };
 
 const fetchCurrentFruit = async () => {

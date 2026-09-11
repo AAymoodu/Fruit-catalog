@@ -1,5 +1,6 @@
 const fetchFruits = async () => {
-  const url = "http://localhost:4000/fruits/";
+  // const url = "http://localhost:4000/fruits/";
+  const url = "https://fruit-catalog-backend.onrender.com/fruits/";
   try {
     const response = await fetch(url);
     const data = await response.json();
